@@ -38,20 +38,11 @@
     "shell-quote": "^1.8.5",
     "simple-git": "^3.35.3",
     "svgo": "^3.3.4",
-    "tar": "^7.5.3",
+    "tar": "^8.0.0",
     "unhead": "^2.1.13",
     "vite": "^6.2.1",
     "ws": "^8.21.0",
     "yaml": "^2.8.3"
-  },
-  "pnpm": {
-    "overrides": {
-      "glob": "^14.0.6",
-      "minimatch": "^11.0.3"
-    },
-    "patchedDependencies": {
-      "deepmerge@4.3.1": "patches/deepmerge@4.3.1.patch"
-    }
   },
   "packageManager": "pnpm@12.31.0"
 }
